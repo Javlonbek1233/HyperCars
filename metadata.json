@@ -1,0 +1,6 @@
+{
+  "name": "HyperCars",
+  "description": "A futuristic supercar platform with 3D showroom, engine sound simulator, comparison tool, rankings, encyclopedia, AI car advisor, and virtual garage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
